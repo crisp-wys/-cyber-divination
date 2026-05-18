@@ -1,0 +1,607 @@
+{
+  "description": "八宫卦序表。每宫8卦，共64卦。世应位置由卦在宫中的排位决定。",
+  "palaces": {
+    "乾": {
+      "element": "金",
+      "hexagrams": [
+        {
+          "index": 1,
+          "name": "乾为天",
+          "shiPosition": 6,
+          "upperTrigram": "乾",
+          "lowerTrigram": "乾",
+          "binaryIndex": 64
+        },
+        {
+          "index": 44,
+          "name": "天风姤",
+          "shiPosition": 1,
+          "upperTrigram": "乾",
+          "lowerTrigram": "巽",
+          "binaryIndex": 60
+        },
+        {
+          "index": 33,
+          "name": "天山遁",
+          "shiPosition": 2,
+          "upperTrigram": "乾",
+          "lowerTrigram": "艮",
+          "binaryIndex": 58
+        },
+        {
+          "index": 12,
+          "name": "天地否",
+          "shiPosition": 3,
+          "upperTrigram": "乾",
+          "lowerTrigram": "坤",
+          "binaryIndex": 57
+        },
+        {
+          "index": 20,
+          "name": "风地观",
+          "shiPosition": 4,
+          "upperTrigram": "巽",
+          "lowerTrigram": "坤",
+          "binaryIndex": 25
+        },
+        {
+          "index": 23,
+          "name": "山地剥",
+          "shiPosition": 5,
+          "upperTrigram": "艮",
+          "lowerTrigram": "坤",
+          "binaryIndex": 9
+        },
+        {
+          "index": 35,
+          "name": "火地晋",
+          "shiPosition": 4,
+          "upperTrigram": "离",
+          "lowerTrigram": "坤",
+          "binaryIndex": 41
+        },
+        {
+          "index": 14,
+          "name": "火天大有",
+          "shiPosition": 3,
+          "upperTrigram": "离",
+          "lowerTrigram": "乾",
+          "binaryIndex": 48
+        }
+      ]
+    },
+    "坎": {
+      "element": "水",
+      "hexagrams": [
+        {
+          "index": 29,
+          "name": "坎为水",
+          "shiPosition": 6,
+          "upperTrigram": "坎",
+          "lowerTrigram": "坎",
+          "binaryIndex": 19
+        },
+        {
+          "index": 60,
+          "name": "水泽节",
+          "shiPosition": 1,
+          "upperTrigram": "坎",
+          "lowerTrigram": "兑",
+          "binaryIndex": 23
+        },
+        {
+          "index": 3,
+          "name": "水雷屯",
+          "shiPosition": 2,
+          "upperTrigram": "坎",
+          "lowerTrigram": "震",
+          "binaryIndex": 21
+        },
+        {
+          "index": 63,
+          "name": "水火既济",
+          "shiPosition": 3,
+          "upperTrigram": "坎",
+          "lowerTrigram": "离",
+          "binaryIndex": 22
+        },
+        {
+          "index": 49,
+          "name": "泽火革",
+          "shiPosition": 4,
+          "upperTrigram": "兑",
+          "lowerTrigram": "离",
+          "binaryIndex": 54
+        },
+        {
+          "index": 55,
+          "name": "雷火丰",
+          "shiPosition": 5,
+          "upperTrigram": "震",
+          "lowerTrigram": "离",
+          "binaryIndex": 38
+        },
+        {
+          "index": 36,
+          "name": "地火明夷",
+          "shiPosition": 4,
+          "upperTrigram": "坤",
+          "lowerTrigram": "离",
+          "binaryIndex": 6
+        },
+        {
+          "index": 7,
+          "name": "地水师",
+          "shiPosition": 3,
+          "upperTrigram": "坤",
+          "lowerTrigram": "坎",
+          "binaryIndex": 3
+        }
+      ]
+    },
+    "艮": {
+      "element": "土",
+      "hexagrams": [
+        {
+          "index": 52,
+          "name": "艮为山",
+          "shiPosition": 6,
+          "upperTrigram": "艮",
+          "lowerTrigram": "艮",
+          "binaryIndex": 10
+        },
+        {
+          "index": 22,
+          "name": "山火贲",
+          "shiPosition": 1,
+          "upperTrigram": "艮",
+          "lowerTrigram": "离",
+          "binaryIndex": 14
+        },
+        {
+          "index": 26,
+          "name": "山天大畜",
+          "shiPosition": 2,
+          "upperTrigram": "艮",
+          "lowerTrigram": "乾",
+          "binaryIndex": 16
+        },
+        {
+          "index": 41,
+          "name": "山泽损",
+          "shiPosition": 3,
+          "upperTrigram": "艮",
+          "lowerTrigram": "兑",
+          "binaryIndex": 15
+        },
+        {
+          "index": 38,
+          "name": "火泽睽",
+          "shiPosition": 4,
+          "upperTrigram": "离",
+          "lowerTrigram": "兑",
+          "binaryIndex": 47
+        },
+        {
+          "index": 10,
+          "name": "天泽履",
+          "shiPosition": 5,
+          "upperTrigram": "乾",
+          "lowerTrigram": "兑",
+          "binaryIndex": 63
+        },
+        {
+          "index": 61,
+          "name": "风泽中孚",
+          "shiPosition": 4,
+          "upperTrigram": "巽",
+          "lowerTrigram": "兑",
+          "binaryIndex": 31
+        },
+        {
+          "index": 53,
+          "name": "风山渐",
+          "shiPosition": 3,
+          "upperTrigram": "巽",
+          "lowerTrigram": "艮",
+          "binaryIndex": 26
+        }
+      ]
+    },
+    "震": {
+      "element": "木",
+      "hexagrams": [
+        {
+          "index": 51,
+          "name": "震为雷",
+          "shiPosition": 6,
+          "upperTrigram": "震",
+          "lowerTrigram": "震",
+          "binaryIndex": 37
+        },
+        {
+          "index": 16,
+          "name": "雷地豫",
+          "shiPosition": 1,
+          "upperTrigram": "震",
+          "lowerTrigram": "坤",
+          "binaryIndex": 33
+        },
+        {
+          "index": 40,
+          "name": "雷水解",
+          "shiPosition": 2,
+          "upperTrigram": "震",
+          "lowerTrigram": "坎",
+          "binaryIndex": 35
+        },
+        {
+          "index": 32,
+          "name": "雷风恒",
+          "shiPosition": 3,
+          "upperTrigram": "震",
+          "lowerTrigram": "巽",
+          "binaryIndex": 36
+        },
+        {
+          "index": 46,
+          "name": "地风升",
+          "shiPosition": 4,
+          "upperTrigram": "坤",
+          "lowerTrigram": "巽",
+          "binaryIndex": 4
+        },
+        {
+          "index": 48,
+          "name": "水风井",
+          "shiPosition": 5,
+          "upperTrigram": "坎",
+          "lowerTrigram": "巽",
+          "binaryIndex": 20
+        },
+        {
+          "index": 28,
+          "name": "泽风大过",
+          "shiPosition": 4,
+          "upperTrigram": "兑",
+          "lowerTrigram": "巽",
+          "binaryIndex": 52
+        },
+        {
+          "index": 17,
+          "name": "泽雷随",
+          "shiPosition": 3,
+          "upperTrigram": "兑",
+          "lowerTrigram": "震",
+          "binaryIndex": 53
+        }
+      ]
+    },
+    "巽": {
+      "element": "木",
+      "hexagrams": [
+        {
+          "index": 57,
+          "name": "巽为风",
+          "shiPosition": 6,
+          "upperTrigram": "巽",
+          "lowerTrigram": "巽",
+          "binaryIndex": 28
+        },
+        {
+          "index": 9,
+          "name": "风天小畜",
+          "shiPosition": 1,
+          "upperTrigram": "巽",
+          "lowerTrigram": "乾",
+          "binaryIndex": 32
+        },
+        {
+          "index": 37,
+          "name": "风火家人",
+          "shiPosition": 2,
+          "upperTrigram": "巽",
+          "lowerTrigram": "离",
+          "binaryIndex": 30
+        },
+        {
+          "index": 42,
+          "name": "风雷益",
+          "shiPosition": 3,
+          "upperTrigram": "巽",
+          "lowerTrigram": "震",
+          "binaryIndex": 29
+        },
+        {
+          "index": 25,
+          "name": "天雷无妄",
+          "shiPosition": 4,
+          "upperTrigram": "乾",
+          "lowerTrigram": "震",
+          "binaryIndex": 61
+        },
+        {
+          "index": 21,
+          "name": "火雷噬嗑",
+          "shiPosition": 5,
+          "upperTrigram": "离",
+          "lowerTrigram": "震",
+          "binaryIndex": 45
+        },
+        {
+          "index": 27,
+          "name": "山雷颐",
+          "shiPosition": 4,
+          "upperTrigram": "艮",
+          "lowerTrigram": "震",
+          "binaryIndex": 13
+        },
+        {
+          "index": 18,
+          "name": "山风蛊",
+          "shiPosition": 3,
+          "upperTrigram": "艮",
+          "lowerTrigram": "巽",
+          "binaryIndex": 12
+        }
+      ]
+    },
+    "离": {
+      "element": "火",
+      "hexagrams": [
+        {
+          "index": 30,
+          "name": "离为火",
+          "shiPosition": 6,
+          "upperTrigram": "离",
+          "lowerTrigram": "离",
+          "binaryIndex": 46
+        },
+        {
+          "index": 56,
+          "name": "火山旅",
+          "shiPosition": 1,
+          "upperTrigram": "离",
+          "lowerTrigram": "艮",
+          "binaryIndex": 42
+        },
+        {
+          "index": 50,
+          "name": "火风鼎",
+          "shiPosition": 2,
+          "upperTrigram": "离",
+          "lowerTrigram": "巽",
+          "binaryIndex": 44
+        },
+        {
+          "index": 64,
+          "name": "火水未济",
+          "shiPosition": 3,
+          "upperTrigram": "离",
+          "lowerTrigram": "坎",
+          "binaryIndex": 43
+        },
+        {
+          "index": 4,
+          "name": "山水蒙",
+          "shiPosition": 4,
+          "upperTrigram": "艮",
+          "lowerTrigram": "坎",
+          "binaryIndex": 11
+        },
+        {
+          "index": 59,
+          "name": "风水涣",
+          "shiPosition": 5,
+          "upperTrigram": "巽",
+          "lowerTrigram": "坎",
+          "binaryIndex": 27
+        },
+        {
+          "index": 6,
+          "name": "天水讼",
+          "shiPosition": 4,
+          "upperTrigram": "乾",
+          "lowerTrigram": "坎",
+          "binaryIndex": 59
+        },
+        {
+          "index": 13,
+          "name": "天火同人",
+          "shiPosition": 3,
+          "upperTrigram": "乾",
+          "lowerTrigram": "离",
+          "binaryIndex": 62
+        }
+      ]
+    },
+    "坤": {
+      "element": "土",
+      "hexagrams": [
+        {
+          "index": 2,
+          "name": "坤为地",
+          "shiPosition": 6,
+          "upperTrigram": "坤",
+          "lowerTrigram": "坤",
+          "binaryIndex": 1
+        },
+        {
+          "index": 24,
+          "name": "地雷复",
+          "shiPosition": 1,
+          "upperTrigram": "坤",
+          "lowerTrigram": "震",
+          "binaryIndex": 5
+        },
+        {
+          "index": 19,
+          "name": "地泽临",
+          "shiPosition": 2,
+          "upperTrigram": "坤",
+          "lowerTrigram": "兑",
+          "binaryIndex": 7
+        },
+        {
+          "index": 11,
+          "name": "地天泰",
+          "shiPosition": 3,
+          "upperTrigram": "坤",
+          "lowerTrigram": "乾",
+          "binaryIndex": 8
+        },
+        {
+          "index": 34,
+          "name": "雷天大壮",
+          "shiPosition": 4,
+          "upperTrigram": "震",
+          "lowerTrigram": "乾",
+          "binaryIndex": 40
+        },
+        {
+          "index": 43,
+          "name": "泽天夬",
+          "shiPosition": 5,
+          "upperTrigram": "兑",
+          "lowerTrigram": "乾",
+          "binaryIndex": 56
+        },
+        {
+          "index": 5,
+          "name": "水天需",
+          "shiPosition": 4,
+          "upperTrigram": "坎",
+          "lowerTrigram": "乾",
+          "binaryIndex": 24
+        },
+        {
+          "index": 8,
+          "name": "水地比",
+          "shiPosition": 3,
+          "upperTrigram": "坎",
+          "lowerTrigram": "坤",
+          "binaryIndex": 17
+        }
+      ]
+    },
+    "兑": {
+      "element": "金",
+      "hexagrams": [
+        {
+          "index": 58,
+          "name": "兑为泽",
+          "shiPosition": 6,
+          "upperTrigram": "兑",
+          "lowerTrigram": "兑",
+          "binaryIndex": 55
+        },
+        {
+          "index": 47,
+          "name": "泽水困",
+          "shiPosition": 1,
+          "upperTrigram": "兑",
+          "lowerTrigram": "坎",
+          "binaryIndex": 51
+        },
+        {
+          "index": 45,
+          "name": "泽地萃",
+          "shiPosition": 2,
+          "upperTrigram": "兑",
+          "lowerTrigram": "坤",
+          "binaryIndex": 49
+        },
+        {
+          "index": 31,
+          "name": "泽山咸",
+          "shiPosition": 3,
+          "upperTrigram": "兑",
+          "lowerTrigram": "艮",
+          "binaryIndex": 50
+        },
+        {
+          "index": 39,
+          "name": "水山蹇",
+          "shiPosition": 4,
+          "upperTrigram": "坎",
+          "lowerTrigram": "艮",
+          "binaryIndex": 18
+        },
+        {
+          "index": 15,
+          "name": "地山谦",
+          "shiPosition": 5,
+          "upperTrigram": "坤",
+          "lowerTrigram": "艮",
+          "binaryIndex": 2
+        },
+        {
+          "index": 62,
+          "name": "雷山小过",
+          "shiPosition": 4,
+          "upperTrigram": "震",
+          "lowerTrigram": "艮",
+          "binaryIndex": 34
+        },
+        {
+          "index": 54,
+          "name": "雷泽归妹",
+          "shiPosition": 3,
+          "upperTrigram": "震",
+          "lowerTrigram": "兑",
+          "binaryIndex": 39
+        }
+      ]
+    }
+  },
+  "trigrams": {
+    "乾": {
+      "index": 0,
+      "binary": "111",
+      "element": "金",
+      "nature": "天"
+    },
+    "兑": {
+      "index": 1,
+      "binary": "110",
+      "element": "金",
+      "nature": "泽"
+    },
+    "离": {
+      "index": 2,
+      "binary": "101",
+      "element": "火",
+      "nature": "火"
+    },
+    "震": {
+      "index": 3,
+      "binary": "100",
+      "element": "木",
+      "nature": "雷"
+    },
+    "巽": {
+      "index": 4,
+      "binary": "011",
+      "element": "木",
+      "nature": "风"
+    },
+    "坎": {
+      "index": 5,
+      "binary": "010",
+      "element": "水",
+      "nature": "水"
+    },
+    "艮": {
+      "index": 6,
+      "binary": "001",
+      "element": "土",
+      "nature": "山"
+    },
+    "坤": {
+      "index": 7,
+      "binary": "000",
+      "element": "土",
+      "nature": "地"
+    }
+  }
+}

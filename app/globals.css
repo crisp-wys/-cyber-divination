@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #111111;
+  --color-gold: #d4af37;
+  --color-gold-light: #f0d060;
+  --color-gold-dim: #8b7320;
+  --color-card: #1a1a1a;
+  --color-card-hover: #222222;
+  --color-border: #2a2a2a;
+  --color-text: #e0e0e0;
+  --color-text-secondary: #a0a0a0;
+  --color-muted: #666666;
+  --color-accent-green: #4ade80;
+  --color-accent-red: #ef4444;
+  --color-accent-orange: #fb923c;
+}
+
+@layer base {
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+  html {
+    height: 100%;
+  }
+  body {
+    height: 100%;
+    background-color: #111111;
+    color: #e0e0e0;
+  }
+}
+
+/* 铜钱翻转动画 */
+@keyframes coin-flip {
+  0% { transform: rotateY(0deg) rotateX(0deg); }
+  25% { transform: rotateY(360deg) rotateX(20deg); }
+  50% { transform: rotateY(720deg) rotateX(-10deg); }
+  75% { transform: rotateY(1080deg) rotateX(5deg); }
+  100% { transform: rotateY(1260deg) rotateX(0deg); }
+}
+
+@utility animate-coin-flip {
+  animation: coin-flip 1.2s ease-out forwards;
+}
+
+/* 爻象淡入 */
+@keyframes line-appear {
+  0% { opacity: 0; transform: translateY(-20px) scale(0.8); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@utility animate-line-appear {
+  animation: line-appear 0.4s ease-out forwards;
+}
+
+/* 金光闪烁 */
+@keyframes gold-shimmer {
+  0%, 100% { box-shadow: 0 0 5px rgba(212, 175, 55, 0.3); }
+  50% { box-shadow: 0 0 20px rgba(212, 175, 55, 0.6), 0 0 40px rgba(212, 175, 55, 0.2); }
+}
+
+@utility animate-gold-shimmer {
+  animation: gold-shimmer 2s ease-in-out infinite;
+}
+
+/* 能量条填充 */
+@keyframes energy-fill {
+  0% { width: 0%; }
+  100% { width: var(--energy-value); }
+}
+
+@utility animate-energy-fill {
+  animation: energy-fill 1s ease-out forwards;
+}
+
+/* 脉冲呼吸 */
+@keyframes pulse-breath {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@utility animate-pulse-breath {
+  animation: pulse-breath 2s ease-in-out infinite;
+}
+
+/* 滚动条暗色风格 */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 2px;
+}
